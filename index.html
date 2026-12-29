@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>LiftQuest</title>
+  <meta name="theme-color" content="#12141c">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon-192.png">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="app"></main>
+  <nav id="nav" hidden>
+    <button data-tab="train">Train</button>
+    <button data-tab="library">Exercises</button>
+    <button data-tab="ranks">Ranks</button>
+    <button data-tab="profile">Me</button>
+  </nav>
+  <dialog id="sheet"></dialog>
+  <div id="toast" popover="manual" role="status"></div>
+  <script src="config.js"></script>
+  <script src="supabase.js"></script>
+  <script src="exercises.js"></script>
+  <script src="store.js"></script>
+  <script src="game.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
